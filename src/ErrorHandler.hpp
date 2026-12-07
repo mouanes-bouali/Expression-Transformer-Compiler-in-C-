@@ -1,3 +1,9 @@
+/*
+
+@author Mouanes Bouali, VUT FIT Brno, xboualm00
+
+@brief the class helps printing costume throws
+*/
 #include <cstdio>
 #include <string>
 class ErrorHandler {
