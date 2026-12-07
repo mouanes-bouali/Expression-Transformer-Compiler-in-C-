@@ -1,3 +1,9 @@
+/*
+
+@author Mouanes Bouali, VUT FIT Brno, xboualm00
+
+@brief a class for the token type
+*/
 #include <iostream>
 #include <string>
 
@@ -34,8 +40,9 @@ enum TokenType_
   DIV,
   MOD,
   POW,
-  TERN
-
+  TERN,
+  BEGIN,
+  END,
 };
 
 class Token {
@@ -50,13 +57,16 @@ public:
     _lexeme = lexeme;
   }
   Token(const Token &other) = default;
-  Token &operator=(const Token &other) = default;
-  Token(Token &&other) noexcept = default;
-  Token &operator=(Token &&other) noexcept = default;
+ 
   ~Token() = default;
 
 std::string   getLexime()
 {
     return _lexeme;
 }
+TokenType_   getType()
+{
+    return _type;
+}
+
 };
