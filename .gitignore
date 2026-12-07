@@ -1,6 +1,7 @@
 # Prerequisites
 *.d
-build
+build/
+build.ninja
 # Compiled Object files
 *.slo
 *.lo
